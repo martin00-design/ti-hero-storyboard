@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Video Hero · Variante A — Storyboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --marine:#1B3A4B; --marine-soft:#2C5870; --petrol:#4FA8BD; --petrol-deep:#2E7585;
+    --soft:#DEEEF2; --bg:#F5F8FA; --cream:#DCE9F0; --ink:#0F2531; --muted:#5B6F7B;
+    --line:#D4DEE5; --star:#F4B400; --red:#E10339;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,Arial,sans-serif;line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 28px 70px}
+  header.hero{background:linear-gradient(135deg,var(--marine),var(--petrol-deep));color:#fff;border-radius:18px;padding:34px 36px;margin-bottom:34px}
+  header.hero .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin:0 0 10px}
+  header.hero h1{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:34px;line-height:1.12;margin:0 0 12px}
+  header.hero p{margin:0;opacity:.92;font-size:15px;max-width:760px}
+  .meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px;font-size:13px;opacity:.9}
+  .meta b{font-weight:600}
+  .intro{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:30px;font-size:14.5px;color:var(--marine-soft)}
+  .scene{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:24px;display:grid;grid-template-columns:340px 1fr}
+  .scene .imgcol{background:var(--cream);position:relative;min-height:300px;display:flex;align-items:center;justify-content:center}
+  .scene .imgcol img{width:100%;height:100%;object-fit:cover;display:block}
+  .montage{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr;width:100%;height:100%;min-height:300px;gap:2px;background:var(--cream)}
+  .montage img{width:100%;height:100%;object-fit:cover}
+  .body{padding:22px 26px}
+  .scenenum{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--petrol);color:#fff;font-weight:600;font-size:14px;margin-right:10px}
+  .scene h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:21px;margin:0 0 14px;display:flex;align-items:center;color:var(--marine)}
+  .overlay-chip{display:inline-block;background:var(--marine);color:#fff;font-size:14px;font-weight:500;padding:7px 14px;border-radius:8px;margin:0 0 14px}
+  .overlay-chip.none{background:var(--soft);color:var(--muted)}
+  .row{font-size:14px;margin:8px 0;color:var(--ink)}
+  .row .lbl{display:inline-block;min-width:118px;color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;vertical-align:top}
+  .row .val{display:inline-block;width:calc(100% - 128px)}
+  .row.src .val{color:var(--muted);font-size:13px}
+  .star{color:var(--star);letter-spacing:2px}
+  @media (max-width:720px){.scene{grid-template-columns:1fr}.scene .imgcol{min-height:240px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">Tropeninstitut.Wien · Startseiten-Hero-Video</p>
+    <h1>Variante A — „Ankommen &amp; beraten lassen"<br>Storyboard &amp; Bildauswahl</h1>
+    <p>Kurzes, lautloses Video oben auf der Startseite (4:5, ca. 35–40 Sekunden, Endlos-Loop mit Texteinblendungen). Jedes Bild wird mit KI sanft animiert; die Szenen werden mit Übergängen und Texteinblendungen zusammengeschnitten.</p>
+    <div class="meta"><span><b>Stand:</b> 27.06.2026</span><span><b>Vom Kunden gewählt:</b> Variante A</span><span><b>Status:</b> Bildauswahl</span></div>
+  </header>
+
+  <div class="intro">
+    Pro Szene das vorgeschlagene Bild aus den Praxis- und Team-Aufnahmen, dazu was passiert und welcher Text eingeblendet wird. Anschließend werden die Bilder mit VEO animiert und zum fertigen Hero-Video geschnitten.
+  </div>
+
+  <!-- SZENE 1 -->
+  <div class="scene">
+    <div class="imgcol"><img alt="Begrüßung" src="Bildauswahl/s1_begruessung_alex.jpeg"></div>
+    <div class="body">
+      <h2><span class="scenenum">1</span> Begrüßung</h2>
+      <div class="overlay-chip none">Keine Einblendung — ruhiger Auftakt</div>
+      <div class="row"><span class="lbl">Was passiert</span><span class="val">Ruhiger, frontaler Blick in die Kamera, freundliches Lächeln, helle Praxis im Hintergrund. Sofort der Eindruck: ein Arzt, der sich Zeit nimmt.</span></div>
+      <div class="row"><span class="lbl">KI-Bewegung</span><span class="val">Sehr leichtes Heranfahren (Push-in), minimale natürliche Bewegung; Gesicht nah am Original.</span></div>
+      <div class="row src"><span class="lbl">Bild</span><span class="val">s1_begruessung_alex · Alternative: s1_alt_alex</span></div>
+    </div>
+  </div>
+
+  <!-- SZENE 2 -->
+  <div class="scene">
+    <div class="imgcol"><img alt="Beratungssituation" src="Bildauswahl/s2_beratung_schreibtisch.jpeg"></div>
+    <div class="body">
+      <h2><span class="scenenum">2</span> Beratungssituation</h2>
+      <div class="overlay-chip">„Willkommen."</div>
+      <div class="row"><span class="lbl">Was passiert</span><span class="val">Helle Beratung am Schreibtisch. Auf dem Monitor lässt sich eine Reiseziel-Karte einblenden. Warm und persönlich.</span></div>
+      <div class="row"><span class="lbl">KI-Bewegung</span><span class="val">Langsamer Push-in Richtung Schreibtisch; Bildschirminhalt (Reiseziel-Karte) per Overlay/KI ergänzbar.</span></div>
+      <div class="row src"><span class="lbl">Bild</span><span class="val">s2_beratung_schreibtisch · Alternative: s2_alt_ordinationsraum</span></div>
+    </div>
+  </div>
+
+  <!-- SZENE 3 -->
+  <div class="scene">
+    <div class="imgcol"><img alt="Das Gespräch" src="Bildauswahl/s3_alex_kunde.png"></div>
+    <div class="body">
+      <h2><span class="scenenum">3</span> Das Gespräch</h2>
+      <div class="overlay-chip">„Beratung, die sich Zeit nimmt."</div>
+      <div class="row"><span class="lbl">Was passiert</span><span class="val">Fortführung der Beratung am selben Schreibtisch: Prof. Zoufaly im Gespräch mit einem Patienten. Aufmerksames Zuhören, zugewandte, vertrauensvolle Atmosphäre.</span></div>
+      <div class="row"><span class="lbl">KI-Bewegung</span><span class="val">Sanfter Push-in über die Schulter des Patienten auf Alex; leichte, natürliche Bewegung.</span></div>
+      <div class="row src"><span class="lbl">Bild</span><span class="val">s3_alex_kunde (KI-generiert) · Alternative: s3_gespraech</span></div>
+    </div>
+  </div>
+
+  <!-- SZENE 4 -->
+  <div class="scene">
+    <div class="imgcol"><img alt="Reiseziel" src="Bildauswahl/s4_reiseziel.jpeg"></div>
+    <div class="body">
+      <h2><span class="scenenum">4</span> Reiseziel</h2>
+      <div class="overlay-chip">„Für jedes Reiseziel das Richtige."</div>
+      <div class="row"><span class="lbl">Was passiert</span><span class="val">Sanft erscheint der Globus, eine feine Linie zieht von Wien zum Reiseziel — der Bogen von der Beratung zur Reise.</span></div>
+      <div class="row"><span class="lbl">KI-Bewegung</span><span class="val">Animierte Reiselinie / leichte Globus-Rotation, farblich im CI.</span></div>
+      <div class="row src"><span class="lbl">Bild</span><span class="val">s4_reiseziel (KI-generiert)</span></div>
+    </div>
+  </div>
+
+  <!-- SZENE 5 -->
+  <div class="scene">
+    <div class="imgcol" style="padding:0">
+      <div class="montage">
+        <img alt="Alex" src="Bildauswahl/s1_begruessung_alex.jpeg">
+        <img alt="Mitarbeiterin 1" src="Bildauswahl/s5_frau1_pirker-krassnig.jpeg">
+        <img alt="Mitarbeiterin 2" src="Bildauswahl/s5_frau2.jpeg">
+      </div>
+    </div>
+    <div class="body">
+      <h2><span class="scenenum">5</span> Das Team</h2>
+      <div class="overlay-chip">„Ein Team, das sich kümmert."</div>
+      <div class="row"><span class="lbl">Was passiert</span><span class="val">Drei Porträts nacheinander: zuerst Prof. Zoufaly, dann die beiden Mitarbeiterinnen. Freundlich, helle Räume, ein Lächeln — ein eingespieltes Team.</span></div>
+      <div class="row"><span class="lbl">KI-Bewegung</span><span class="val">Drei Porträts nacheinander mit weichen Übergängen (Alex → Mitarbeiterin 1 → Mitarbeiterin 2), je leichtes Push-in.</span></div>
+      <div class="row src"><span class="lbl">Bilder</span><span class="val">s1_begruessung_alex · s5_frau1_pirker-krassnig · s5_frau2</span></div>
+    </div>
+  </div>
+
+  <!-- SZENE 6 -->
+  <div class="scene">
+    <div class="imgcol"><img alt="Ausklang & Logo" src="Bildauswahl/s6_ausklang_empfang.jpeg"></div>
+    <div class="body">
+      <h2><span class="scenenum">6</span> Ausklang &amp; Logo</h2>
+      <div class="overlay-chip">Logo · „Reise- &amp; Infektionsmedizin · 1060 Wien" · <span class="star">★★★★★</span></div>
+      <div class="row"><span class="lbl">Was passiert</span><span class="val">Ruhiger Ausklang im hellen Raum, das Logo erscheint sanft.</span></div>
+      <div class="row"><span class="lbl">KI-Bewegung</span><span class="val">Ruhiger Stillstand bzw. minimales Push-in, Logo-Fade-in. Anfang und Ende hell → nahtloser Hero-Loop.</span></div>
+      <div class="row src"><span class="lbl">Bild</span><span class="val">s6_ausklang_empfang · Alternative: s2_alt_ordinationsraum</span></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
